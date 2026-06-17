@@ -1,6 +1,5 @@
 package com.student.student_api.Repository;
 
-// Use the Entity, not the DTO
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

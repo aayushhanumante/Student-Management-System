@@ -1,7 +1,6 @@
 package com.student.student_api.Service;
 import com.student.student_api.DTO.StudentDTO;
 import com.student.student_api.Repository.StudentRepository;
-import com.student.student_api.Service.StudentServices;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.List;
@@ -43,7 +42,6 @@ public class StudentServiceImpl implements StudentServices {
         return mapToDTO(updatedStudent);
     }
 
-    @Override
     public StudentDTO createStudent(StudentDTO studentDTO) {
         com.student.student_api.entity.Student student = new com.student.student_api.entity.Student();
         student.setName(studentDTO.getName());
